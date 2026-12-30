@@ -383,7 +383,7 @@ Clear search caches.
 
 ## Examples
 
-See [ranking_search_examples.py](../examples/ranking_search_examples.py) for comprehensive examples including:
+See [ranking_search_examples.py](../examples/scripts/advanced/ranking_search_examples.py) for comprehensive examples including:
 
 1. Basic BM25 ranked search
 2. Hybrid search with structure boosting
@@ -492,4 +492,4 @@ Structure-aware boosting uses:
 
 - [Document Parsing](parsing-filing-data.md)
 - [XBRL Querying](xbrl-querying.md)
-- [Examples](../examples/ranking_search_examples.py)
+- [Examples](../examples/scripts/advanced/ranking_search_examples.py)
